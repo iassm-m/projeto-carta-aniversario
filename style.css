@@ -1,0 +1,267 @@
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+
+body {
+  background: linear-gradient(-45deg, #ffc1e3, #ffffff, #f48fb1, #c2185b);
+  background-size: 400% 400%;
+  animation: gradientMove 10s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+
+.card {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.3);
+    padding: 50px;
+    border-radius: 30px;
+    backdrop-filter: blur(5px);
+}
+
+.card-container {
+    display: flex;
+    /* coloca os elementos lado a lado */
+    justify-content: center;
+    /* centraliza horizontalmente */
+    align-items: center;
+    /* alinha verticalmente */
+    gap: 20px;
+    /* espaço entre as imagens */
+}
+
+.stitch-img {
+    width: 150px;
+    /* controla o tamanho */
+    height: auto;
+    /* mantém a proporção */
+}
+
+/* Container para as imagens lado a lado */
+.card-container {
+    display: flex;
+    flex-direction: column;
+    /* imagens em cima, texto embaixo */
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.stitch-img {
+    width: 150px;
+    height: auto;
+    margin: 0 10px;
+}
+
+/* Animação de pulinho */
+@keyframes bounce {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+/* Aplica a animação */
+.bounce {
+    animation: bounce 1s infinite;
+}
+
+.stitch-img:nth-child(1) {
+    animation-delay: 0s;
+}
+
+.stitch-img:nth-child(2) {
+    animation-delay: 0.5s;
+}
+
+
+.Happy__Birthday {
+    font-family: 'Dancing Script', cursive;
+    color: #c2185b;
+    font-size: 3.5em;
+    font-weight: 700;
+    text-shadow: 2px 2px 5px rgba(255, 255, 255, 0.7);
+    animation: fadeIn 2s ease-in;
+}
+
+/* Ajustes para celular */
+@media (max-width: 480px) {
+  .card {
+    padding: 15px;
+  }
+  .stitch-img {
+    width: 80px;
+  }
+  .Happy__Birthday {
+    font-size: 1.5em;
+  }
+  .cake {
+    transform: scale(0.8);
+  }
+}
+
+/* O Bolo Decorado */
+.cake {
+    position: relative;
+    top: 90px;
+    /* desloca o bolo para baixo */
+    width: 150px;
+    height: 100px;
+    background: #f48fb1;
+    border-radius: 10px 10px 0 0;
+    box-shadow: inset 0 -10px 0 #ad1457,
+        0 10px 20px rgba(0, 0, 0, 0.1);
+    margin: 20px auto;
+}
+
+/* Andares do bolo */
+.tier {
+    position: relative;
+    background: #f48fb1;
+    border-radius: 10px 10px 0 0;
+    box-shadow: inset 0 -10px 0 #ad1457,
+        0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Base maior */
+.tier.base {
+    width: 150px;
+    height: 100px;
+    margin: 0 auto;
+    position: relative;
+}
+
+/* Topo menor */
+.tier.top {
+    width: 100px;
+    height: 70px;
+    margin: 0 auto;
+    position: relative;
+    top: -170px;
+    /* sobe para encaixar sobre a base */
+}
+
+/* Cobertura escorrendo em cada camada */
+.tier::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 20px;
+    background: #fff;
+    /* cor da cobertura */
+    border-radius: 10px 10px 15px 15px;
+    box-shadow: inset 0 -3px 0 rgba(0, 0, 0, 0.05);
+}
+
+/* Gotas da cobertura da base */
+.tier.base .drop {
+    position: absolute;
+    width: 15px;
+    height: 20px;
+    background: #fff;
+    border-radius: 50%;
+    bottom: 0;
+}
+
+.tier.base .drop:nth-child(1) {
+    left: 20px;
+}
+
+.tier.base .drop:nth-child(2) {
+    left: 60px;
+}
+
+.tier.base .drop:nth-child(3) {
+    left: 100px;
+}
+
+/* Gotas da cobertura do topo */
+.tier.top .drop {
+    position: absolute;
+    width: 12px;
+    height: 15px;
+    background: #fff;
+    border-radius: 50%;
+    bottom: 0;
+}
+
+.tier.top .drop:nth-child(1) {
+    left: 15px;
+}
+
+.tier.top .drop:nth-child(2) {
+    left: 45px;
+}
+
+.tier.top .drop:nth-child(3) {
+    left: 75px;
+}
+
+.tier.top .drop:nth-child(1) {
+    left: 15px;
+}
+
+.tier.top .drop:nth-child(2) {
+    left: 45px;
+}
+
+.tier.top .drop:nth-child(3) {
+    left: 75px;
+}
+
+/* A Vela e a Chama Animada */
+.candle {
+    width: 10px;
+    height: 30px;
+    background: white;
+    position: absolute;
+    top: -30px;
+    left: 100px;
+    transform: translateX(-50%);
+}
+
+.flame {
+    width: 15px;
+    height: 20px;
+    background: orange;
+    border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+    position: absolute;
+    top: -25px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: flicker 0.1s infinite alternate;
+}
+
+@keyframes flicker {
+    from {
+        transform: translateX(-50%) scale(1);
+        opacity: 0.9;
+    }
+
+    to {
+        transform: translateX(-50%) scale(1.1);
+        opacity: 1;
+    }
+}
+
+/* Corações Caindo */
+.heart {
+  position: fixed;
+  top: -5vh;
+  font-size: 1.5rem;
+  user-select: none;
+  animation: fall 6s linear infinite;
+}  
+@keyframes fall {
+  0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+  100% { transform: translateY(110vh) rotate(360deg); opacity: 1; }
+}
