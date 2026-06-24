@@ -26,6 +26,7 @@ git clone https://github.com/iass-m/projeto-carta-aniversario.git
 carta-aniversário/
 ├── index.html    --> Estrutura principal
 ├── style.css     --> Estilos e layout
+├── script.js     --> Animações
 ```
 ---
 
@@ -50,7 +51,7 @@ body {
 ---
 
 ## 💡 Qual foi a inspiração para esse projeto?
-Este projeto foi criado para praticar HTML e CSS de uma maneira divertida focando em criar mensagens criativas para enviar nos aniversários de quem amamos.
+Este projeto foi criado para praticar HTML, CSS e JavaScript de uma maneira divertida focando em criar mensagens criativas para enviar nos aniversários de quem amamos.
 
 ---
 
